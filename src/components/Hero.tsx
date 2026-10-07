@@ -56,7 +56,7 @@ const Hero = () => {
       {/* Background Image - positioned at bottom */}
       <div className="relative z-0 w-full mt-auto">
         <img 
-          src="/helping-hands.jpeg" 
+          src="/helping-hands.png" 
           alt="Helping Hands" 
           className="w-full h-auto object-cover object-bottom"
         />
